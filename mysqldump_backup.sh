@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 dbhost="localhost"
-dbpass="q12we34rt5"
+dbpass="example"
 dbuser="root"
 
 _date="/bin/date"
